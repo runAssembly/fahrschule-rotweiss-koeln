@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fahrschule ROT-WEISS – Deine Fahrschule in Köln-Ehrenfeld | Führerschein Klasse B</title>
+<meta name="description" content="Fahrschule ROT-WEISS in Köln-Ehrenfeld – persönliche Führerscheinausbildung. Klasse B, Begleitetes Fahren BF17, Anhänger BE & Intensivkurse. Subbelrather Straße 351, 50825 Köln. Jetzt anfragen: 0221 551199." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --red:#D6001C;         /* ROT – confident signal red */
+    --red-dark:#A80016;
+    --red-soft:#fdeaec;
+    --ink:#17181c;         /* charcoal */
+    --ink-2:#31333a;
+    --muted:#6c6f78;
+    --line:#e9e9ee;
+    --bg:#ffffff;
+    --bg-soft:#f6f7f9;
+    --bg-charcoal:#1b1c21;
+    --radius:20px;
+    --shadow:0 22px 60px -22px rgba(20,15,18,.30);
+    --shadow-sm:0 10px 28px -14px rgba(20,15,18,.22);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4,.display{font-family:'Poppins',sans-serif;line-height:1.1;letter-spacing:-.02em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:'Poppins',sans-serif;font-weight:800;font-size:.7rem;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--red);
+    margin-bottom:18px;
+  }
+  .eyebrow::before{content:"";width:30px;height:3px;background:var(--red);border-radius:2px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:'Poppins',sans-serif;font-weight:700;font-size:.95rem;
+    padding:15px 28px;border-radius:12px;cursor:pointer;border:0;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(214,0,28,.6)}
+  .btn-primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border:1.6px solid rgba(255,255,255,.5)}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#000;transform:translateY(-2px)}
+  .btn-outline{background:#fff;color:var(--ink);border:1.6px solid var(--line)}
+  .btn-outline:hover{border-color:var(--red);color:var(--red);transform:translateY(-2px)}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo-mark{width:46px;height:46px;border-radius:11px;overflow:hidden;display:flex;flex:none;
+    box-shadow:0 8px 18px -8px rgba(214,0,28,.6);font-family:'Poppins';font-weight:900}
+  .logo-mark .l,.logo-mark .r{width:50%;height:100%;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .logo-mark .l{background:var(--red);color:#fff}
+  .logo-mark .r{background:#fff;color:var(--ink);border:1px solid var(--line);border-left:0}
+  .logo-txt{display:flex;flex-direction:column;line-height:1.05}
+  .logo-txt b{font-family:'Poppins';font-weight:800;font-size:1.1rem;color:var(--ink);letter-spacing:.02em}
+  .logo-txt small{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{font-weight:600;font-size:.93rem;color:var(--ink-2);transition:color .15s}
+  .nav-links a:hover{color:var(--red)}
+  .nav-cta{display:flex;align-items:center;gap:16px}
+  .nav-phone{display:flex;align-items:center;gap:8px;font-weight:800;font-size:.95rem;color:var(--ink);font-family:'Poppins'}
+  .nav-phone svg{color:var(--red)}
+  .burger{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
+  .burger span{width:24px;height:2.5px;background:var(--ink);border-radius:2px;transition:.2s}
+
+  /* HERO – split composition, distinct from full-bleed overlay */
+  .hero{position:relative;background:var(--bg-charcoal);color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-30%;left:-8%;width:52%;height:160%;
+    background:radial-gradient(circle at 30% 40%,rgba(214,0,28,.35),transparent 62%);z-index:0}
+  .hero .wrap{position:relative;z-index:2}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;
+    padding:78px 0 84px}
+  .hero-copy{max-width:560px}
+  .hero-flag{display:inline-flex;gap:5px;margin-bottom:22px}
+  .hero-flag i{width:26px;height:8px;border-radius:2px;display:block}
+  .hero-flag i:first-child{background:var(--red)}
+  .hero-flag i:last-child{background:#fff}
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4.1rem);font-weight:900;margin-bottom:22px;letter-spacing:-.03em}
+  .hero h1 .hl{color:var(--red);position:relative;white-space:nowrap}
+  .hero p.lead{font-size:clamp(1.05rem,2.1vw,1.24rem);color:rgba(255,255,255,.82);max-width:520px;margin-bottom:32px;font-weight:400}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:10px;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+    font-size:.84rem;font-weight:600;color:#fff}
+  .chip svg{color:var(--red);flex:none}
+  .hero-media{position:relative}
+  .hero-media .frame{border-radius:22px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.7);
+    border:4px solid #fff;aspect-ratio:4/3.05;background:#2a2b31}
+  .hero-media .frame img{width:100%;height:100%;object-fit:cover}
+  .hero-media::after{content:"";position:absolute;right:-14px;bottom:-14px;width:120px;height:120px;
+    border-radius:18px;background:var(--red);z-index:-1}
+  .hero-badge{position:absolute;left:-18px;bottom:26px;background:#fff;color:var(--ink);border-radius:14px;
+    padding:14px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;max-width:230px}
+  .hero-badge .ic{width:42px;height:42px;border-radius:11px;background:var(--red-soft);color:var(--red);
+    display:flex;align-items:center;justify-content:center;flex:none}
+  .hero-badge b{font-family:'Poppins';font-weight:800;font-size:.98rem;display:block;line-height:1.2}
+  .hero-badge small{color:var(--muted);font-size:.76rem}
+
+  /* MARKER BAND */
+  .band{background:var(--red)}
+  .band .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:26px 0}
+  .bitem{text-align:center;padding:6px 12px;position:relative;color:#fff}
+  .bitem:not(:last-child)::after{content:"";position:absolute;right:0;top:18%;height:64%;width:1px;background:rgba(255,255,255,.28)}
+  .bitem .num{font-family:'Poppins';font-weight:900;font-size:clamp(1.3rem,3.4vw,2rem);color:#fff;line-height:1}
+  .bitem .lbl{font-size:.78rem;color:rgba(255,255,255,.85);margin-top:7px;font-weight:600}
+
+  /* SECTIONS */
+  section{padding:92px 0}
+  .sec-head{max-width:680px;margin-bottom:54px}
+  .sec-head.center{margin:0 auto 54px;text-align:center}
+  .sec-head h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;margin-bottom:16px}
+  .sec-head p{color:var(--muted);font-size:1.08rem}
+  .soft{background:var(--bg-soft)}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:4/3.2;background:var(--bg-soft)}
+  .about-media img{width:100%;height:100%;object-fit:cover}
+  .about-media .tape{position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,var(--red) 0 50%,#fff 50% 100%)}
+  .about-copy p{color:var(--ink-2);margin-bottom:18px;font-size:1.05rem}
+  .ticks{list-style:none;display:flex;flex-direction:column;gap:13px;margin-top:24px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--ink-2)}
+  .ticks li svg{flex:none;color:var(--red);margin-top:3px}
+
+  /* WHY cards */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 26px;
+    box-shadow:var(--shadow-sm);transition:transform .2s, box-shadow .2s;border-top:3px solid var(--red)}
+  .vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .vicon{width:50px;height:50px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+    background:var(--red-soft);color:var(--red);margin-bottom:18px}
+  .vcard h3{font-size:1.14rem;font-weight:700;margin-bottom:9px}
+  .vcard p{color:var(--muted);font-size:.95rem}
+
+  /* CLASSES */
+  .class-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+  .cls{cursor:pointer;border:1px solid var(--line);border-radius:16px;padding:26px 24px;background:#fff;
+    transition:transform .18s, box-shadow .18s, border-color .18s;position:relative;overflow:hidden}
+  .cls::before{content:"";position:absolute;top:0;left:0;width:5px;height:100%;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform .2s}
+  .cls:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .cls:hover::before{transform:scaleY(1)}
+  .cls .cat{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:12px;display:block}
+  .cls .badge{font-family:'Poppins';font-weight:900;font-size:2rem;color:var(--ink);line-height:1}
+  .cls .nm{font-weight:700;font-size:.98rem;margin:12px 0 4px}
+  .cls .more{font-size:.82rem;color:var(--muted);display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-weight:700;font-family:'Poppins'}
+  .cls .more svg{transition:transform .18s}
+  .cls:hover .more{color:var(--red)}
+  .cls:hover .more svg{transform:translateX(3px)}
+
+  /* ANGEBOTE strip */
+  .off-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .offc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow-sm)}
+  .offc .oi{width:46px;height:46px;border-radius:12px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .offc h3{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+  .offc p{color:var(--muted);font-size:.95rem}
+
+  /* AUSBILDUNG two-col */
+  .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .edu{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .edu .top{padding:32px 34px 26px;border-bottom:1px solid var(--line)}
+  .edu .tag{display:inline-block;font-family:'Poppins';font-weight:800;font-size:.7rem;letter-spacing:.16em;
+    text-transform:uppercase;color:#fff;background:var(--red);padding:5px 13px;border-radius:8px;margin-bottom:16px}
+  .edu h3{font-size:1.45rem;font-weight:800;margin-bottom:12px}
+  .edu .top p{color:var(--muted)}
+  .edu .body{padding:26px 34px 34px}
+  .edu ul{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .edu li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+  .edu li svg{flex:none;color:var(--red);margin-top:3px}
+  .edu li b{font-weight:700}
+  .hours{margin-top:22px;background:var(--bg-soft);border-radius:14px;padding:18px 20px}
+  .hours h4{font-family:'Poppins';font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+  .hours .row{display:flex;justify-content:space-between;gap:14px;font-size:.9rem;padding:5px 0;border-bottom:1px dashed var(--line)}
+  .hours .row:last-child{border-bottom:0}
+  .hours .row span:last-child{font-weight:700;text-align:right}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+  .qa{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;transition:box-shadow .2s}
+  .qa[open]{box-shadow:var(--shadow-sm)}
+  .qa summary{list-style:none;cursor:pointer;padding:22px 24px;font-family:'Poppins';font-weight:700;
+    font-size:1.03rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa summary .plus{width:26px;height:26px;flex:none;position:relative}
+  .qa summary .plus::before,.qa summary .plus::after{content:"";position:absolute;background:var(--red);border-radius:2px;transition:.2s}
+  .qa summary .plus::before{top:12px;left:4px;right:4px;height:2.5px}
+  .qa summary .plus::after{left:12px;top:4px;bottom:4px;width:2.5px}
+  .qa[open] summary .plus::after{transform:rotate(90deg);opacity:0}
+  .qa .ans{padding:0 24px 22px;color:var(--ink-2);font-size:.98rem}
+
+  /* CONTACT / FORM */
+  .contact{background:var(--ink);color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:start}
+  .contact h2{color:#fff;font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:16px}
+  .contact .lead{color:rgba(255,255,255,.72);font-size:1.08rem;margin-bottom:30px}
+  .cinfo{display:flex;flex-direction:column;gap:16px;margin-bottom:22px}
+  .cinfo a,.cinfo div{display:flex;align-items:center;gap:14px;color:#fff;font-weight:500}
+  .cinfo .ci{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:var(--red);flex:none}
+  .cinfo small{display:block;color:rgba(255,255,255,.55);font-weight:500;font-size:.78rem}
+  .map{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);margin-top:6px}
+  .map iframe{width:100%;height:200px;border:0;display:block;filter:grayscale(.2)}
+  .form-card{background:#fff;border-radius:22px;padding:34px;color:var(--ink);box-shadow:var(--shadow)}
+  .form-card h3{font-size:1.3rem;font-weight:800;margin-bottom:6px}
+  .form-card p.fh{color:var(--muted);font-size:.94rem;margin-bottom:22px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-weight:600;font-size:.85rem;margin-bottom:7px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:11px;font-family:inherit;
+    font-size:.96rem;background:var(--bg-soft);transition:border-color .15s, background .15s}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--red);background:#fff}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-note{font-size:.78rem;color:var(--muted);margin-top:6px}
+  .form-success{display:none;text-align:center;padding:30px 10px}
+  .form-success svg{color:#1f9d55;margin-bottom:14px}
+  .form-success h3{margin-bottom:8px}
+  .form-success p{color:var(--muted)}
+
+  /* FOOTER */
+  footer{background:#121317;color:rgba(255,255,255,.6);padding:58px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .foot-brand b{font-family:'Poppins';font-weight:800;font-size:1.1rem;color:#fff}
+  .foot-col h4{color:#fff;font-family:'Poppins';font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
+  .foot-col a,.foot-col p{color:rgba(255,255,255,.6);font-size:.92rem;display:block;margin-bottom:9px;transition:color .15s}
+  .foot-col a:hover{color:#fff}
+  .foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:22px;font-size:.82rem;color:rgba(255,255,255,.42)}
+  .foot-desc{font-size:.92rem;max-width:340px;margin-bottom:16px}
+
+  /* MODAL */
+  .modal-overlay{position:fixed;inset:0;background:rgba(15,10,12,.66);backdrop-filter:blur(4px);
+    z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal-overlay.open{display:flex;animation:fade .2s ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .modal{background:#fff;border-radius:22px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;
+    box-shadow:0 30px 80px -20px rgba(0,0,0,.5);animation:pop .25s cubic-bezier(.2,.8,.3,1)}
+  @keyframes pop{from{transform:translateY(16px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+  .modal-head{padding:30px 32px 22px;border-bottom:1px solid var(--line);position:relative}
+  .modal-head .cat{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+  .modal-head .big{font-family:'Poppins';font-weight:900;font-size:2.1rem;margin:6px 0 2px;color:var(--red)}
+  .modal-head h3{font-size:1.15rem;font-weight:700}
+  .modal-close{position:absolute;top:22px;right:22px;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+  .modal-close:hover{background:var(--bg-soft);transform:rotate(90deg)}
+  .modal-body{padding:26px 32px 32px}
+  .modal-body p{color:var(--ink-2);margin-bottom:16px}
+  .modal-body ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:22px}
+  .modal-body li{display:flex;gap:10px;font-size:.95rem;color:var(--ink-2)}
+  .modal-body li svg{color:var(--red);flex:none;margin-top:3px}
+  .modal-body .btn{width:100%}
+  .modal-body .disc{font-size:.76rem;color:var(--muted);margin-top:14px;text-align:center}
+
+  @media(max-width:920px){
+    .nav-links,.nav-phone{display:none}
+    .burger{display:flex}
+    .hero-grid,.why-grid,.edu-grid,.about-grid,.contact-grid,.off-grid{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr 1fr}
+    .hero-media{max-width:460px;margin:8px auto 0}
+    .band .grid{grid-template-columns:repeat(2,1fr);gap:22px 8px}
+    .bitem:nth-child(2)::after{display:none}
+    .foot-grid{grid-template-columns:1fr;gap:26px}
+    .mobile-menu.open{display:flex}
+    .about-grid{direction:ltr}
+  }
+  @media(max-width:520px){
+    section{padding:62px 0}
+    .frow{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+    .off-grid{grid-template-columns:1fr}
+    .bitem::after{display:none!important}
+  }
+  .mobile-menu{display:none;flex-direction:column;gap:4px;padding:12px 24px 20px;border-top:1px solid var(--line);background:#fff}
+  .mobile-menu a{padding:12px 4px;font-weight:600;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  .mobile-menu .btn{margin-top:12px}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <span class="logo-mark"><span class="l">R</span><span class="r">W</span></span>
+      <span class="logo-txt"><b>Fahrschule ROT-WEISS</b><small>Köln-Ehrenfeld</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#ueber">Über uns</a>
+      <a href="#klassen">Führerschein</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+49221551199" class="nav-phone">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0221 551199
+      </a>
+      <button class="btn btn-primary" onclick="openEnquiry()">Jetzt anfragen</button>
+    </div>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#ueber" onclick="toggleMenu()">Über uns</a>
+    <a href="#klassen" onclick="toggleMenu()">Führerschein</a>
+    <a href="#ablauf" onclick="toggleMenu()">Ablauf</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    <a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
+    <button class="btn btn-primary" onclick="toggleMenu();openEnquiry()">Jetzt anfragen</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="hero-flag"><i></i><i></i></span>
+        <span class="eyebrow">Deine Fahrschule in Köln-Ehrenfeld</span>
+        <h1>Sicher ans Steuer – in <span class="hl">Rot &amp; Weiß</span>.</h1>
+        <p class="lead">Willkommen bei der Fahrschule ROT-WEISS in Köln-Ehrenfeld. Persönliche Führerscheinausbildung mit klaren Ansagen, viel Geduld und einem Team, das dich Schritt für Schritt bis zur bestandenen Prüfung begleitet.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="openEnquiry()">Kostenlos beraten lassen</button>
+          <a href="#klassen" class="btn btn-ghost">Führerschein ansehen</a>
+        </div>
+        <div class="hero-chips">
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Klasse B &amp; BF17</span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Anhänger BE</span>
+          <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Intensivkurse</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="frame"><img src="assets/hero.png" alt="Fahrschülerin mit Fahrlehrer im Auto der Fahrschule ROT-WEISS in Köln-Ehrenfeld" /></div>
+        <div class="hero-badge">
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></span>
+          <div><b>Köln-Ehrenfeld</b><small>Subbelrather Straße 351</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKER BAND -->
+<div class="band">
+  <div class="wrap">
+    <div class="grid">
+      <div class="bitem"><div class="num">Klasse&nbsp;B</div><div class="lbl">Dein Pkw-Führerschein</div></div>
+      <div class="bitem"><div class="num">BF17</div><div class="lbl">Begleitetes Fahren ab 17</div></div>
+      <div class="bitem"><div class="num">BE</div><div class="lbl">Auto mit Anhänger</div></div>
+      <div class="bitem"><div class="num">Ehrenfeld</div><div class="lbl">Mitten in deinem Veedel</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ÜBER UNS -->
+<section id="ueber">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media">
+        <span class="tape"></span>
+        <img src="assets/car.png" alt="Fahrschulwagen der Fahrschule ROT-WEISS in Köln-Ehrenfeld" />
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">Über uns</span>
+        <h2 style="font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;margin-bottom:16px">Persönliche Fahrschule im Herzen von Ehrenfeld</h2>
+        <p>Die Fahrschule ROT-WEISS unter Inhaber Harald-Peter Schilling ist deine persönliche Fahrschule in Köln-Ehrenfeld. Bei uns bist du keine Nummer: Wir nehmen uns Zeit für dich, gehen auf dein Tempo ein und begleiten dich geduldig vom ersten Kennenlernen bis zur bestandenen Prüfung.</p>
+        <p>Ob Klasse B, begleitetes Fahren ab 17 (BF17) oder der Anhänger-Führerschein BE – deine Ausbildung findet in ruhiger, vertrauensvoller Atmosphäre statt. Wer schnell zum Ziel möchte, ist mit unseren Intensivkursen richtig.</p>
+        <ul class="ticks">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Persönliche Betreuung – kleine, familiäre Fahrschule</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Zentral in Köln-Ehrenfeld, Subbelrather Straße 351</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Intensivkurse für alle, die zügig zum Führerschein wollen</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Warum ROT-WEISS</span>
+      <h2>Geradlinig, geduldig &amp; sicher ans Steuer</h2>
+      <p>Wer eine persönliche Fahrschule sucht, die sich wirklich Zeit nimmt, ist bei uns richtig.</p>
+    </div>
+    <div class="why-grid">
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Persönlich &amp; familiär</h3>
+        <p>Bei uns kennst du dein Team persönlich. Wir begleiten dich mit Geduld und Erfahrung – und sind für deine Fragen immer ansprechbar.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg></div>
+        <h3>Ausbildung im Pkw</h3>
+        <p>Du lernst im Auto Schritt für Schritt sicher zu fahren – in deinem Tempo, mit klaren Erklärungen und routinierter Anleitung.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <h3>Intensiv möglich</h3>
+        <p>Du hast es eilig? Mit unseren Intensivkursen bringst du Theorie und Praxis in kurzer Zeit strukturiert hinter dich.</p>
+      </div>
+      <div class="vcard">
+        <div class="vicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+        <h3>Mitten in Ehrenfeld</h3>
+        <p>Zentral an der Subbelrather Straße 351 – gut erreichbar in einem der lebendigsten Veedel Kölns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section id="klassen">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Führerschein-Klassen</span>
+      <h2>Dein Weg zum Pkw-Führerschein</h2>
+      <p>Wir bilden dich rund um die Klasse B aus – tippe auf eine Karte für alle Details.</p>
+    </div>
+    <div class="class-grid" id="classGrid"></div>
+    <p style="text-align:center;color:var(--muted);margin-top:28px;font-size:.94rem">Nicht sicher, welche Variante die richtige ist? <a href="#" onclick="openEnquiry();return false" style="color:var(--red);font-weight:700">Wir beraten dich kostenlos &rarr;</a></p>
+  </div>
+</section>
+
+<!-- WEITERE ANGEBOTE -->
+<section class="soft" id="angebote">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Weitere Angebote</span>
+      <h2>Mehr als nur der erste Führerschein</h2>
+      <p>Auch nach der Ausbildung sind wir für dich da.</p>
+    </div>
+    <div class="off-grid">
+      <div class="offc">
+        <div class="oi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <h3>Intensivkurse</h3>
+        <p>Strukturierte Kompaktausbildung in Theorie und/oder Praxis – ideal, wenn du zügig zum Führerschein kommen möchtest.</p>
+      </div>
+      <div class="offc">
+        <div class="oi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+        <h3>Auffrischungsstunden</h3>
+        <p>Schon länger nicht mehr gefahren? Wir bringen dich mit gezielten Auffrischungsstunden wieder sicher ans Steuer.</p>
+      </div>
+      <div class="offc">
+        <div class="oi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Aufbauseminar (ASF)</h3>
+        <p>Aufbauseminar für Fahranfänger in der Probezeit – sprich uns an, wir informieren dich zu Ablauf und Terminen.</p>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--muted);margin-top:24px;font-size:.9rem">Ruf uns einfach an unter <a href="tel:+49221551199" style="color:var(--red);font-weight:700">0221 551199</a> – wir beraten dich gern.</p>
+  </div>
+</section>
+
+<!-- ABLAUF -->
+<section id="ablauf">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Deine Ausbildung</span>
+      <h2>Theorie &amp; Praxis – Schritt für Schritt</h2>
+      <p>So läuft deine Ausbildung bei der Fahrschule ROT-WEISS ab.</p>
+    </div>
+    <div class="edu-grid">
+      <!-- Theorie -->
+      <div class="edu">
+        <div class="top">
+          <span class="tag">Theorie</span>
+          <h3>Theoretischer Unterricht</h3>
+          <p>Damit du zügig zum Führerschein kommst, machst du parallel zur Praxis deine Theorie. Wir bereiten dich verständlich und in Ruhe auf die theoretische Prüfung vor.</p>
+        </div>
+        <div class="body">
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Klasse B: <b>12 Doppelstunden</b> Grundstoff (à 90 Min) + Zusatzstoff</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Verständliche Erklärungen in ruhiger Atmosphäre</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Bei Vorbesitz einer Klasse verkürzt sich der Unterricht</span></li>
+          </ul>
+          <div class="hours">
+            <h4>Theorie &amp; Büro</h4>
+            <div class="row"><span>Termine</span><span>nach Vereinbarung</span></div>
+            <div class="row"><span>Am besten</span><span>einfach anrufen</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Praxis -->
+      <div class="edu">
+        <div class="top">
+          <span class="tag">Praxis</span>
+          <h3>Praktischer Fahrunterricht</h3>
+          <p>Im praktischen Unterricht bringt dich dein Fahrlehrer Schritt für Schritt sicher ans Steuer – in deinem Tempo und mit klaren Ansagen.</p>
+        </div>
+        <div class="body">
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Ausbildung im <b>Pkw</b> – Schritt für Schritt sicher fahren</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Individuelles Tempo – so viele Stunden, wie du brauchst</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Gezielte Vorbereitung auf die praktische Prüfung</span></li>
+          </ul>
+          <div class="hours">
+            <h4>Vorgeschriebene Sonderfahrten (Kl. B)</h4>
+            <div class="row"><span>Überland (Bundes-/Landstraße)</span><span>5 Stunden</span></div>
+            <div class="row"><span>Autobahn</span><span>4 Stunden</span></div>
+            <div class="row"><span>Dämmerung / Dunkelheit</span><span>3 Stunden</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="max-width:1180px;margin:26px auto 0">
+      <div class="about-media" style="aspect-ratio:auto;height:auto">
+        <img src="assets/theorie.png" alt="Theorieunterricht bei der Fahrschule ROT-WEISS in Köln-Ehrenfeld" style="aspect-ratio:16/7;object-fit:cover" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="soft">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Häufige Fragen</span>
+      <h2>Gut zu wissen</h2>
+      <p>Die wichtigsten Fragen rund um deinen Führerschein bei ROT-WEISS.</p>
+    </div>
+    <div class="faq">
+      <details class="qa">
+        <summary>Ab wann kann ich mit der Ausbildung starten?<span class="plus"></span></summary>
+        <div class="ans">Für den begleiteten Führerschein (BF17) kannst du dich bereits mit 16½ Jahren anmelden und die Ausbildung beginnen. Den regulären Pkw-Führerschein (Klasse B) machst du ab 17½ Jahren, die Fahrerlaubnis erhältst du dann mit 17 (BF17) bzw. 18 Jahren.</div>
+      </details>
+      <details class="qa">
+        <summary>Welche Führerschein-Klassen bietet ihr an?<span class="plus"></span></summary>
+        <div class="ans">Wir bilden dich rund um den Pkw aus: Klasse B, begleitetes Fahren ab 17 (BF17) und die Anhänger-Erweiterung BE. Dazu bieten wir Intensivkurse an. Ruf uns an, wenn du dir bei der passenden Variante unsicher bist – wir beraten dich kostenlos.</div>
+      </details>
+      <details class="qa">
+        <summary>Wie melde ich mich an?<span class="plus"></span></summary>
+        <div class="ans">Am einfachsten über das Anfrage-Formular auf dieser Seite oder telefonisch unter 0221 551199. Wir melden uns bei dir zurück, klären deine Fragen und finden gemeinsam einen passenden Termin für Anmeldung und Theorie.</div>
+      </details>
+      <details class="qa">
+        <summary>Wann finden Theorie und Anmeldung statt?<span class="plus"></span></summary>
+        <div class="ans">Theorie- und Anmeldetermine vereinbaren wir individuell mit dir. Am besten rufst du kurz an – dann finden wir gemeinsam einen Termin, der zu deinem Alltag passt.</div>
+      </details>
+      <details class="qa">
+        <summary>Gibt es einen Intensivkurs?<span class="plus"></span></summary>
+        <div class="ans">Ja. Mit unseren Intensivkursen absolvierst du Theorie und/oder Praxis in kompakter, strukturierter Form – ideal, wenn du in kurzer Zeit zum Führerschein kommen möchtest. Sprich uns auf die aktuellen Termine an.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--red)">Kontakt &amp; Anmeldung</span>
+        <h2>Starte jetzt deinen Führerschein.</h2>
+        <p class="lead">Besuch uns in Köln-Ehrenfeld oder ruf uns einfach an – wir beraten dich gerne persönlich und melden uns schnellstmöglich bei dir zurück.</p>
+        <div class="cinfo">
+          <a href="tel:+49221551199"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span>0221 551199<small>Ruf uns direkt an</small></span></a>
+          <div><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11a8 8 0 0 0-16 0c0 6.5 8 11 8 11z"/><circle cx="12" cy="11" r="2.5"/></svg></span><span>Subbelrather Straße 351, 50825 Köln<small>Köln-Ehrenfeld</small></span></div>
+        </div>
+        <div class="map">
+          <iframe title="Standort Fahrschule ROT-WEISS Köln-Ehrenfeld" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Subbelrather%20Stra%C3%9Fe%20351%2C%2050825%20K%C3%B6ln&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+      <!-- FORM -->
+      <div class="form-card">
+        <div id="formInner">
+          <h3>Kostenlos beraten lassen</h3>
+          <p class="fh">Fülle das Formular aus – wir melden uns bei dir.</p>
+          <form onsubmit="submitForm(event)">
+            <div class="frow">
+              <div class="field"><label>Vorname &amp; Name</label><input required type="text" placeholder="Dein Name"></div>
+              <div class="field"><label>Telefon</label><input required type="tel" placeholder="Deine Nummer"></div>
+            </div>
+            <div class="field"><label>E-Mail</label><input type="email" placeholder="deine@email.de"></div>
+            <div class="field"><label>Wunschklasse</label>
+              <select id="f_class">
+                <option>Klasse B (Pkw)</option>
+                <option>Begleitetes Fahren BF17</option>
+                <option>Klasse BE (Anhänger)</option>
+                <option>Intensivkurs</option>
+                <option>Noch unsicher</option>
+              </select>
+            </div>
+            <div class="field"><label>Nachricht (optional)</label><textarea rows="2" placeholder="Deine Frage an uns…"></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Anfrage absenden</button>
+            <p class="form-note">Mit dem Absenden erklärst du dich mit der Verarbeitung deiner Daten zur Kontaktaufnahme einverstanden.</p>
+          </form>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+          <h3>Danke, wir haben deine Anfrage!</h3>
+          <p>Wir melden uns schnellstmöglich bei dir zurück. Bis bald bei der Fahrschule ROT-WEISS!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="logo-mark"><span class="l">R</span><span class="r">W</span></span><b>Fahrschule ROT-WEISS</b></div>
+        <p class="foot-desc">Deine persönliche Fahrschule in Köln-Ehrenfeld. Führerscheinausbildung für den Pkw – Klasse B, begleitetes Fahren BF17, Anhänger BE &amp; Intensivkurse. Sicher, geduldig und geradlinig ans Steuer.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Standort</h4>
+        <p>Subbelrather Straße 351<br>50825 Köln-Ehrenfeld</p>
+        <p>Inhaber: Harald-Peter Schilling</p>
+      </div>
+      <div class="foot-col">
+        <h4>Kontakt</h4>
+        <a href="tel:+49221551199">0221 551199</a>
+        <a href="#klassen">Führerschein</a>
+        <a href="#faq">Häufige Fragen</a>
+        <a href="#kontakt">Jetzt anfragen</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Fahrschule ROT-WEISS · Köln-Ehrenfeld</span>
+      <span>Impressum · Datenschutz</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script>
+/* ---- Führerscheinklassen – nur verifizierte / sichere Angebote der Fahrschule ROT-WEISS ---- */
+const CLASSES = [
+  {code:'B', cat:'Pkw', name:'Der Auto-Führerschein', desc:'Deine neue Freiheit auf vier Rädern. Die klassische Fahrerlaubnis für Pkw bis 3.500 kg zulässiger Gesamtmasse – auch mit kleinem Anhänger. Beginn schon mit 17½ Jahren, den Führerschein erhältst du mit 18.',
+    points:['Pkw bis 3.500 kg zGM · Anhänger bis 750 kg','Start ab 17½, Führerschein ab 18 Jahren','Theorie: 12 Doppelstunden Grundstoff (à 90 Min) + Zusatzstoff','Ausbildung im Pkw – bei uns in Köln-Ehrenfeld']},
+  {code:'BF17', cat:'Ab 17', name:'Begleitetes Fahren ab 17', desc:'Beim begleiteten Fahren machst du deinen Pkw-Führerschein (Klasse B) und darfst schon mit 17 Jahren mit einer eingetragenen Begleitperson fahren. Anmelden kannst du dich bereits mit 16½ Jahren – so sammelst du früh wertvolle Fahrpraxis.',
+    points:['Anmeldung ab 16½ Jahren möglich','Fahren ab 17 mit eingetragener Begleitperson','Gleicher Ausbildungsumfang wie Klasse B','Mehr Routine, bevor du allein fährst']},
+  {code:'BE', cat:'Anhänger', name:'Pkw mit großem Anhänger', desc:'Die Erweiterung der Klasse B für größere Anhänger bis 3.500 kg zulässiger Gesamtmasse. Ideal für Wohnwagen, Pferde- oder Bootsanhänger. Sprich uns einfach an – wir beraten dich zu deiner Anhänger-Ausbildung.',
+    points:['Zugfahrzeug bis 3.500 kg zGM','Anhänger bis 3.500 kg zGM','Aufbauend auf deiner Klasse B','Kein zusätzlicher Theorieunterricht bei Vorbesitz B']},
+  {code:'Intensiv', cat:'Kompakt', name:'Intensivkurs', desc:'Du hast es eilig? Im Intensivkurs absolvierst du Theorie und/oder Praxis in kompakter, strukturierter Form – ideal, wenn du in kurzer Zeit zum Führerschein kommen möchtest. Sprich uns auf die aktuellen Termine an.',
+    points:['Kompakte, strukturierte Ausbildung','Theorie und/oder Praxis im Kurs','Schneller zum Ziel als bei loser Terminwahl','Termine auf Anfrage – ruf uns an']},
+];
+const grid = document.getElementById('classGrid');
+CLASSES.forEach((c,i)=>{
+  const el=document.createElement('div');
+  el.className='cls';
+  el.onclick=()=>openClass(i);
+  el.innerHTML=`<span class="cat">${c.cat}</span><div class="badge">${c.code}</div><div class="nm">${c.name}</div>
+    <span class="more">Details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>`;
+  grid.appendChild(el);
+});
+
+const modal=document.getElementById('modal'), box=document.getElementById('modalBox');
+function openClass(i){
+  const c=CLASSES[i];
+  box.innerHTML=`
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <span class="cat">${c.cat}</span>
+      <div class="big">${c.code}</div>
+      <h3>${c.name}</h3>
+    </div>
+    <div class="modal-body">
+      <p>${c.desc}</p>
+      <ul>${c.points.map(p=>`<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>${p}</span></li>`).join('')}</ul>
+      <button class="btn btn-primary" onclick="closeModal();openEnquiry('${c.name}')">${c.name} anfragen</button>
+      <p class="disc">Kostenlose &amp; unverbindliche Beratung bei der Fahrschule ROT-WEISS.</p>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function openEnquiry(cls){
+  box.innerHTML=`
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Schließen"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <span class="cat">Anmeldung</span>
+      <h3 style="font-size:1.4rem;margin-top:6px">Kostenlos beraten lassen</h3>
+    </div>
+    <div class="modal-body" id="mBody">
+      <form onsubmit="submitForm(event,true)">
+        <div class="field"><label>Vorname &amp; Name</label><input required type="text" placeholder="Dein Name"></div>
+        <div class="frow">
+          <div class="field"><label>Telefon</label><input required type="tel" placeholder="Deine Nummer"></div>
+          <div class="field"><label>E-Mail</label><input type="email" placeholder="deine@email.de"></div>
+        </div>
+        <div class="field"><label>Wunschklasse</label>
+          <select><option ${cls?'selected':''}>${cls||'Klasse B (Pkw)'}</option><option>Klasse B (Pkw)</option><option>Begleitetes Fahren BF17</option><option>Klasse BE (Anhänger)</option><option>Intensivkurs</option><option>Noch unsicher</option></select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Anfrage absenden</button>
+        <p class="disc" style="margin-top:12px">Wir melden uns schnellstmöglich bei dir zurück.</p>
+      </form>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeModal(){modal.classList.remove('open');document.body.style.overflow='';}
+function submitForm(e,inModal){
+  e.preventDefault();
+  if(inModal){
+    document.getElementById('mBody').innerHTML=`<div style="text-align:center;padding:20px 6px">
+      <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#1f9d55" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+      <h3 style="margin:14px 0 8px;font-family:Poppins">Danke, wir haben deine Anfrage!</h3>
+      <p style="color:var(--muted)">Wir melden uns schnellstmöglich bei dir zurück. Bis bald bei der Fahrschule ROT-WEISS!</p></div>`;
+  }else{
+    document.getElementById('formInner').style.display='none';
+    document.getElementById('formSuccess').style.display='block';
+  }
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+</script>
+</body>
+</html>
